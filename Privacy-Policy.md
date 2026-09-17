@@ -1,0 +1,1 @@
+Sudoku Endless app stores data only on your device. It doesn't require internet connection to run and it never tries to send any data anywhere.
